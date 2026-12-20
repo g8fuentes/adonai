@@ -7,6 +7,7 @@ export const WHATSAPP_CONTACT_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${en
 export const categories = [
   { id: 'tortinhas', name: 'Tortinhas', emoji: '🥧' },
   { id: 'surpresas', name: 'Surpresas de uva', emoji: '🍇' },
+  { id: 'paves', name: 'Pavês', emoji: '🍓' },
   { id: 'brownietone', name: 'Brownietone', emoji: '🍫' },
   { id: 'docinhos', name: 'Docinhos', emoji: '🤍' },
 ]
@@ -57,6 +58,16 @@ export const products = [
     badge: 'Para compartilhar',
     imagePosition: '50% 78%',
     images: [img('travessa-uva')],
+  },
+  {
+    id: 'pave-ninho-morango',
+    category: 'paves',
+    name: 'Travessa de pavê de Ninho com geleia de morango',
+    description: 'Camadas de creme de leite Ninho com geleia de morango, finalizado com morangos frescos. Ideal para compartilhar.',
+    price: 94.9,
+    badge: 'Para compartilhar',
+    imagePosition: '50% 48%',
+    images: [img('pave-ninho-morango')],
   },
   {
     id: 'brownietone',
